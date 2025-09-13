@@ -9,5 +9,8 @@ form.addEventListener('submit', function(e) {
 
   mensagem.textContent = `Usuário ${nome} com email ${email} cadastrado com sucesso!`;
 
-  form.reset(); // limpa o formulário
+
+  setTimeout(() => {
+    window.location.href = 'index.html';
+  }, 4000); // redireciona após 4 segundos
 });
