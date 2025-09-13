@@ -9,7 +9,6 @@ form.addEventListener('submit', function(e) {
 
   mensagem.textContent = `Usuário ${nome} com email ${email} cadastrado com sucesso!`;
 
-
   setTimeout(() => {
     window.location.href = 'index.html';
   }, 4000); // redireciona após 4 segundos
